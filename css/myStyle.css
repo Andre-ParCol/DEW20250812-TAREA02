@@ -1,0 +1,92 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.product-section {
+    background-color: #e9f7e9;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.cart-section {
+    background-color: #e9f7e9;
+    border-radius: 5px;
+    min-height: 500px;
+}
+
+.product-item {
+    background-color: #fff8e1;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.quantity-input {
+    width: 70px;
+    display: inline-block;
+}
+
+.category-title {
+    color: #2e7d32;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #4CAF50;
+}
+
+.btn-add {
+    background-color: #ff9800;
+    border: none;
+    color: white;
+}
+
+.btn-add:hover {
+    background-color: #f57c00;
+}
+
+.btn-remove {
+    background-color: #f44336;
+    border: none;
+    color: white;
+    font-size: 0.8rem;
+    padding: 0.25rem 0.5rem;
+}
+
+.btn-remove:hover {
+    background-color: #d32f2f;
+}
+
+.total-section {
+    background-color: #bbdefb;
+    border-radius: 5px;
+}
+
+.table th {
+    background-color: #4CAF50 !important;
+    color: white;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.product-table th, .product-table td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.product-table th {
+    background-color: #4CAF50;
+    color: white;
+}
